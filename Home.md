@@ -8,4 +8,4 @@ These commands allow you to:
 - Parse those datasets into the Unicorn-readable format, and run the experiments.
 - Run the *entire* pipeline automatically.
 
-If you want to run the entire pipeline without thinking about anything else, go to [All-In-One](wiki/All-In-One) now. Otherwise, start from [Preparation](wiki/Preparation)
+If you want to run the entire pipeline without thinking about anything else, go to [All-In-One](wiki/All-In-One) now. Otherwise, start from [Preparation](wiki/Preparation).
