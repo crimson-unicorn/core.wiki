@@ -10,3 +10,5 @@ We don't own the rights to `StreamSpot` or `Cadets` datasets, but they are all p
 
 You are welcome to use your own dataset, but remember, you need to write your own parser so that Unicorn can understand your data.
 
+If you haven't clone the [code](Preparation), do it now before [running the experiments](Experiments).
+
