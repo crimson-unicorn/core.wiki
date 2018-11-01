@@ -13,3 +13,5 @@ Now, you can:
 - Download the modeling code: `make prepare_modeling`
 - Download `libPVM` code (to parse `Cadets` dataset): `make prepare_libpvm`
 - Download them **all** at once: `make prepare`
+
+Now you can proceed to download [datasets](Datasets), or if you have already done so, [run the experiments](Experiments).
