@@ -6,7 +6,7 @@ In this tutorial, we use a toy dataset, which is a subset of the `StreamSpot` da
 ```
 make download_streamspot
 ```
-:copyright: We don't own the rights to `StreamSpot` (or some other DARPA TC datasets), but they are all publicly available online.
+:copyright: We don't own the rights to `StreamSpot` (or some other datasets like DARPA TC), but they are all publicly available online.
 
 :floppy_disk: To make things easier and more predictable for us, we have transported some data to `DataVerse` and some others to `GitHub`. You can find the original DARPA TC E3 data [here](https://drive.google.com/drive/folders/1QlbUFWAGq3Hpl8wVdzOdIoZLFxkII4EK) and E5 data [here](https://drive.google.com/drive/folders/1okt4AYElyBohW4XiOBqmsvjwXsnUjLVf).
 
