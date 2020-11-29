@@ -10,6 +10,7 @@ make download_streamspot
 
 :floppy_disk: To make things easier and more predictable for us, we have transported some data to `DataVerse` and some others to `GitHub`. You can find the original DARPA TC E3 data [here](https://drive.google.com/drive/folders/1QlbUFWAGq3Hpl8wVdzOdIoZLFxkII4EK) and E5 data [here](https://drive.google.com/drive/folders/1okt4AYElyBohW4XiOBqmsvjwXsnUjLVf).
 
+The data should all be downloaded to a `data/` directory under `core/` (the command above creates such a directory for you).
 You are welcome to use your own dataset, but remember, you need to write your own parser so that Unicorn can understand your data. You can learn more about how you can write a parser by understanding the documentation [here](https://github.com/crimson-unicorn/parsers/tree/master/streamspot#graph-format).
 
 If you haven't clone the [code](Preparation), do it now before [running the experiments](Experiments).
