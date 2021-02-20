@@ -4,7 +4,7 @@
 We recommend Linux `Ubuntu` environment with the following dependencies installed. We make things easy for you. Just copy and paste the lines below on your Terminal. Make sure you have the right privileges to do so.
 ```
 apt-get install -y sudo python g++-4.9 libz-dev python-pip python-dev build-essential 
-pip install numpy scipy scikit-learn
+pip install numpy==1.14.3 scipy==0.17.0 scikit-learn==0.19.1
 ```
 Now, you can:
 - Download the parsers: `make prepare_parsers`
