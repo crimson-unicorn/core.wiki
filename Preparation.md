@@ -6,6 +6,19 @@ We recommend Linux `Ubuntu` environment with the following dependencies installe
 apt-get install -y sudo python g++-4.9 libz-dev python-pip python-dev build-essential 
 pip install numpy==1.14.3 scipy==0.17.0 scikit-learn==0.19.1
 ```
+> :information_source: You may receive an error saying that the `g++-4.9` package is not available (for example, if you try to install on Ubuntu 18.04). To solve this, you can add the following to `/etc/apt/sources.list`:
+> ```
+> deb http://dk.archive.ubuntu.com/ubuntu/ xenial main
+> deb http://dk.archive.ubuntu.com/ubuntu/ xenial universe
+> ```
+> and then run `apt update && apt-get install g++-4.9`
+
+:new: To run Visicorn, you want to install additionally:
+```
+apt-get install libsqlite3-dev
+pip install pysqlite
+```
+
 Now, you can:
 - Download the parsers: `make prepare_parsers`
 
